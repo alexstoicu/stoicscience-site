@@ -8,6 +8,9 @@
   <title>Stoic Science // gone stoic</title>
   <meta name="description" content="Stoic Science is on an indefinite sabbatical, practicing what it preached.">
   <meta name="robots" content="noindex, nofollow">
+  <!-- REDIRECT: show the note for 3 seconds, then go to the night shift -->
+  <meta http-equiv="refresh" content="3; url=https://xp.stoicscience.us/">
+  <link rel="canonical" href="https://xp.stoicscience.us/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='22' fill='%23777'/%3E%3C/svg%3E">
   <style>
     html, body { height: 100%; margin: 0; }
@@ -40,7 +43,11 @@
     <p>It is currently on an indefinite sabbatical, contemplating a rock. The rock is doing great.</p>
     <p>What happens next is not in our control. We have accepted this. Mostly.</p>
     <p class="small">memento mori &middot; memento offline<br>
-      meanwhile, the night shift is still open: <a href="https://xp.stoicscience.us/">xp.stoicscience.us</a></p>
+      transferring you to the night shift in <span id="n">3</span>&hellip; <a href="https://xp.stoicscience.us/">xp.stoicscience.us</a></p>
   </main>
+  <script>
+    let n = 3; const el = document.getElementById("n");
+    const t = setInterval(() => { n -= 1; if (n > 0) el.textContent = n; else { clearInterval(t); location.replace("https://xp.stoicscience.us/"); } }, 1000);
+  </script>
 </body>
 </html>
