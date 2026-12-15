@@ -1,71 +1,46 @@
 <!DOCTYPE html>
+<!-- 404 = the same holding page, so every old link lands here. Stoic Science is on hold. The full site is saved on the
+     branch archive/consultancy-site and the tag consultancy-site-2026-12-14. -->
 <html lang="en">
 <head>
-  <!-- ===== 404 PAGE: GitHub Pages shows this file for any address that
-       doesn't exist on the site. =====
-       NOTE: unlike the other pages, links here start with "/" (root-absolute).
-       This page can be shown at any depth (e.g. /old/page/x), where relative
-       links like "css/style.css" would point to the wrong folder. -->
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found | Stoic Science</title>
-  <!-- noindex: keep this page out of search results -->
-  <meta name="robots" content="noindex">
-
-  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/images/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css?v=23">
-  <!-- Visitor statistics: GoatCounter (no cookies, no personal data; dashboard at alexstoicu.goatcounter.com) -->
-  <script data-goatcounter="https://alexstoicu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <title>Stoic Science // gone stoic</title>
+  <meta name="description" content="Stoic Science is on an indefinite sabbatical, practicing what it preached.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='22' fill='%23777'/%3E%3C/svg%3E">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 40%, #1c1c1f 0%, #0b0b0c 70%);
+      color: #d8d6d0; font-family: Georgia, "Times New Roman", serif; text-align: center;
+    }
+    main { max-width: 640px; padding: 32px 24px; }
+    .rock { width: 120px; height: auto; margin: 0 auto 28px; display: block; opacity: 0.9; }
+    .kicker { font: 600 12px/1 Verdana, sans-serif; letter-spacing: 6px; color: #8a877f; text-transform: uppercase; margin: 0 0 18px; }
+    h1 { font-weight: normal; font-size: clamp(28px, 6vw, 46px); line-height: 1.15; margin: 0 0 22px; color: #f1efe9; }
+    p { font-size: 18px; line-height: 1.6; margin: 0 0 14px; color: #b9b6ae; }
+    .small { font: 13px/1.6 Verdana, sans-serif; color: #6f6c65; margin-top: 30px; }
+    a { color: #b9b6ae; }
+    a:hover { color: #f1efe9; }
+  </style>
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ===== HEADER: same block as every page (no aria-current: not a nav page) ===== -->
-  <header class="site-header">
-    <div class="container">
-      <a class="wordmark" href="/"><img class="wordmark-mark" src="/images/logo-mark.svg" width="64" height="64" alt="" aria-hidden="true">Stoic Science</a>
-      <!-- Industry Insights: the live part of the site, set apart between the wordmark and the menu -->
-      <a class="insights-link" href="/blog/"><span class="live-dot" aria-hidden="true"></span>Industry Insights</a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/about.html">About</a></li>
-          <li><a href="/services.html">What I Offer</a></li>
-          <li><a href="/sample-work.html">Sample Work</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <h1>Page not found</h1>
-        <p>The page you are looking for does not exist or has moved.</p>
-      </div>
-    </section>
-
-    <section class="section closing-cta">
-      <div class="container">
-        <div class="button-row">
-          <a class="btn btn-primary" href="/">Home</a>
-          <a class="btn" href="/services.html">What I Offer</a>
-          <a class="btn" href="/contact.html">Contact</a>
-        </div>
-      </div>
-    </section>
+  <main>
+    <!-- a rock, being contemplated -->
+    <svg class="rock" viewBox="0 0 120 80" aria-hidden="true">
+      <path d="M14 70 C8 56 18 36 34 28 C46 16 70 14 84 24 C100 28 112 44 108 58 C106 68 96 72 80 72 L24 72 C19 72 16 71 14 70 Z" fill="#5b5a57"/>
+      <path d="M34 30 C46 20 66 18 80 26" fill="none" stroke="#7a7975" stroke-width="3" stroke-linecap="round"/>
+      <path d="M8 74 H112" stroke="#3a3936" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <p class="kicker">Stoic Science</p>
+    <h1>Out practicing what we preached.</h1>
+    <p>The practice has closed its doors to focus on the one thing it fully controls: nothing.</p>
+    <p>It is currently on an indefinite sabbatical, contemplating a rock. The rock is doing great.</p>
+    <p>What happens next is not in our control. We have accepted this. Mostly.</p>
+    <p class="small">memento mori &middot; memento offline<br>
+      meanwhile, the night shift is still open: <a href="https://xp.stoicscience.us/">xp.stoicscience.us</a></p>
   </main>
-
-  <!-- ===== FOOTER: same block on every page ===== -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Stoic Science</p>
-      <p><a href="https://www.linkedin.com/in/alexstoicu" target="_blank" rel="noopener">LinkedIn</a></p>
-    </div>
-  </footer>
 </body>
 </html>
